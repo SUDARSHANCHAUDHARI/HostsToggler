@@ -13,6 +13,13 @@
 
 Toggles named blocks in /etc/hosts on/off for staging/testing. Each block is delimited by markers so toggling only touches your own entries. Define blocks in blocks.json next to this file. Writing /etc/hosts requires sudo:  sudo python3 hosts_toggler.py on staging blocks.json example: { "staging": ["127.0.0.1 api.local", "127.0.0.1 cdn.local"], "block-social": ["0.0.0.0 twitter.com", "0.0.0.0 reddit.com"] }
 
+## Screenshot
+
+<!-- Add a screenshot at docs/screenshot.png, then uncomment:
+<p align="center"><img src="docs/screenshot.png" alt="HostsToggler screenshot" width="640"></p>
+-->
+_Screenshot coming soon._
+
 ## Installation
 
 Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
