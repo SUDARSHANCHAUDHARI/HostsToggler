@@ -11,7 +11,7 @@
 
 > ⚠️ **v1.0 — written but not yet verified on-device.** Test on your machine before relying on it.
 
-Toggles named blocks in /etc/hosts on/off for staging/testing. Each block is delimited by markers so toggling only touches your own entries. Define blocks in blocks.json next to this file. Writing /etc/hosts requires sudo:  sudo python3 hosts_toggler.py on staging blocks.json example: { "staging": ["127.0.0.1 api.local", "127.0.0.1 cdn.local"], "block-social": ["0.0.0.0 twitter.com", "0.0.0.0 reddit.com"] }
+Toggles named blocks in `/etc/hosts` on and off for staging/testing. Each block is fenced with markers so toggling only touches your own entries; blocks are defined in `blocks.json`. Writing `/etc/hosts` needs `sudo`.
 
 ## Screenshot
 
