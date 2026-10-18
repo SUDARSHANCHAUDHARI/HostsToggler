@@ -71,6 +71,8 @@ def turn_off(name):
     if s not in text:
         print(f"  {name} not active"); return
     before, _, rest = text.partition(s)
+    if e not in rest:
+        print(f"  end marker missing for {name} — /etc/hosts not changed, fix it by hand"); sys.exit(1)
     _, _, after = rest.partition(e)
     write_hosts((before.rstrip() + "\n" + after.lstrip()).rstrip() + "\n")
     print(f"  ✓ {name} off")
