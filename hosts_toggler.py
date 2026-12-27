@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-hosts_toggler.py — HostsToggler (SudarshanTechLabs)   [UNVERIFIED — needs sudo to write /etc/hosts]
+hosts_toggler.py — HostsToggler (SudarshanTechLabs)   [needs sudo to write /etc/hosts]
 
 Toggles named blocks in /etc/hosts on/off for staging/testing. Each block is delimited by
 markers so toggling only touches your own entries. Define blocks in blocks.json next to this
@@ -31,7 +31,7 @@ NAME_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
 HOST_RE = re.compile(r"(?=.{1,253}$)[A-Za-z0-9_-]{1,63}(\.[A-Za-z0-9_-]{1,63})*\.?")
 BLOCKS = Path(__file__).resolve().parent / "blocks.json"
 ABOUT = ("\n  HostsToggler v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 def load_blocks():

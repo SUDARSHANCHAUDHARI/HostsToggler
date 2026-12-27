@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license">
 </p>
 
-> ⚠️ **v1.0 — written but not yet verified on-device.** Test on your machine before relying on it.
+> **Note:** tested on a copy of the hosts file, not yet on the real `/etc/hosts`.
 
 Toggles named blocks in `/etc/hosts` on and off for staging/testing. Each block is fenced with markers so toggling only touches your own entries; blocks are defined in `blocks.json`. Writing `/etc/hosts` needs `sudo`.
 
@@ -22,7 +22,7 @@ _Screenshot coming soon._
 
 ## Installation
 
-Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+Clone the repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
 
 ```bash
 git clone https://github.com/SUDARSHANCHAUDHARI/HostsToggler.git
@@ -44,7 +44,7 @@ python3 hosts_toggler.py --about
 
 ## Tools catalog
 
-Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
+Part of the [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
